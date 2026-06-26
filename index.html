@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akshata — Digital Craftsman</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a class="logo" href="#"><span>A</span>kshata.</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="ruled-lines"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Frontend Developer & Designer</p>
+      <h1>
+        Building things<br>
+        <span class="italic-line">people love</span>
+        to use.
+      </h1>
+      <p class="hero-sub">
+        I craft digital experiences that live at the intersection of visual clarity and functional precision — clean code, considered design.
+      </p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-primary">View my work</a>
+        <a href="#contact" class="btn-ghost">Let's talk →</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <svg viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="55" cy="55" r="50" stroke="#0d0d0d" stroke-width="1" fill="none"/>
+        <path id="circleText" d="M55,55 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" fill="none"/>
+        <text font-family="'Syne',sans-serif" font-size="8.2" font-weight="700" fill="#0d0d0d" letter-spacing="3.8">
+          <textPath href="#circleText">AVAILABLE FOR WORK · OPEN TO PROJECTS ·</textPath>
+        </text>
+      </svg>
+      <div class="hero-badge-center"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">HTML <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">CSS <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">JavaScript <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">React <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">UI Design <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Responsive <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Accessible <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Performance <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">HTML <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">CSS <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">JavaScript <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">React <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">UI Design <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Responsive <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Accessible <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Performance <span class="marquee-dot">✦</span></span>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section id="work">
+    <p class="section-label">Selected Projects</p>
+    <div class="work-grid">
+      <div class="card">
+        <p class="card-num">01</p>
+        <h3 class="card-title">E-Commerce Storefront</h3>
+        <p class="card-desc">A pixel-perfect shopping experience with cart animations, live search, and checkout flow — built from scratch.</p>
+        <p class="card-tag">HTML · CSS · JS</p>
+      </div>
+      <div class="card">
+        <p class="card-num">02</p>
+        <h3 class="card-title">Portfolio OS</h3>
+        <p class="card-desc">An interactive desktop metaphor portfolio — drag windows, open apps. Users explore work the way they explore a computer.</p>
+        <p class="card-tag">Vanilla JS · CSS Grid</p>
+      </div>
+      <div class="card">
+        <p class="card-num">03</p>
+        <h3 class="card-title">Data Dashboard</h3>
+        <p class="card-desc">Real-time analytics UI with animated SVG charts, dark/light mode toggle, and fully keyboard-navigable tables.</p>
+        <p class="card-tag">Chart.js · CSS Custom Props</p>
+      </div>
+      <div class="card">
+        <p class="card-num">04</p>
+        <h3 class="card-title">Restaurant Landing</h3>
+        <p class="card-desc">Atmospheric, scroll-triggered storytelling page for a fine dining restaurant. Photography-forward with type as atmosphere.</p>
+        <p class="card-tag">GSAP · HTML · CSS</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills-section" id="skills">
+    <p class="section-label" style="color:rgba(255,255,255,0.3);">What I Bring</p>
+    <div class="skills-grid">
+      <div class="skill-pill">
+        <span class="skill-name">HTML / CSS</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.96"></div></div>
+        <span class="skill-level">Expert</span>
+      </div>
+      <div class="skill-pill">
+        <span class="skill-name">JavaScript</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.90"></div></div>
+        <span class="skill-level">Advanced</span>
+      </div>
+      <div class="skill-pill">
+        <span class="skill-name">React</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.82"></div></div>
+        <span class="skill-level">Proficient</span>
+      </div>
+      <div class="skill-pill">
+        <span class="skill-name">UI / UX Design</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.88"></div></div>
+        <span class="skill-level">Advanced</span>
+      </div>
+      <div class="skill-pill">
+        <span class="skill-name">Animation</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.78"></div></div>
+        <span class="skill-level">Proficient</span>
+      </div>
+      <div class="skill-pill">
+        <span class="skill-name">Performance</span>
+        <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="0.85"></div></div>
+        <span class="skill-level">Advanced</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-label">The Person Behind It</p>
+    <div class="about-inner">
+      <div class="about-visual">
+        <div class="about-offset-box"></div>
+        <div class="about-photo-frame">
+          <span class="about-initials">AC</span>
+          <div class="about-label-block">Based in India</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>I obsess over the details others skip.</h2>
+        <p>I'm a frontend developer who cares as much about how things feel as how they work. Each project is a chance to create something that's both structurally sound and genuinely delightful.</p>
+        <p>I believe the web is the most accessible canvas in human history — and that every pixel is a responsibility to the person on the other side of the screen.</p>
+        <div class="stat-row">
+          <div class="stat-item">
+            <span class="stat-num" data-count="24">0</span>
+            <span class="stat-desc">Projects shipped</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-desc">Years building</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="100">0</span>
+            <span class="stat-desc">% committed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <h2>Let's make<br>something real.</h2>
+      <p>Have a project, a role, or just an idea? I'd love to hear it.</p>
+      <a href="mailto:akshata@example.com" class="btn-white">Start a conversation</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 Akshata Chougale. All rights reserved.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
